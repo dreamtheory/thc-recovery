@@ -13,7 +13,8 @@ and `.htaccess` sets `DirectoryIndex index.html` so clean addresses work as well
 
 ## Photos and logo
 
-There are no stock photos. Where a photo would go, the generator draws a scene of the Valley hills.
-To use a real photo on a page, put it in `img/` (e.g. `img/office.jpg`) and set `img="office"` and
-`alt="..."` on that page in `sitegen/content.py`, then rebuild. The wordmark is text beside the
-sprout mark (`img/mark.svg`); swap in the client's logo files if they want their existing logo.
+The logo (`img/logo.png` on light, `img/logo-dark.png` on dark, `img/mark.png` for the pinwheel
+alone) and the three photos (`img/circle.jpg`, `smile.jpg`, `support.jpg`) were taken from the
+client's current site at the best resolution available there. For a sharper result, replace them
+with the original logo file and full-size photography. To add photos, put them in `img/` and list
+them in `PHOTOS` in `sitegen/art.py`; any page can also set `img=` and `alt=` in `content.py`.

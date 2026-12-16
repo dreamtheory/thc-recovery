@@ -68,7 +68,7 @@ def menu(prefix, cur_section):
         ("about", "About", "about-us/", "About us", "Progress, <span>not punishment.</span>",
          col("Who we are", ["about-us/", "harm-reduction-model/", "licensing-and-accreditation/"]) +
          col("Getting started", ["admissions/", "insurance-coverage/", "faqs/", "contact/"]) +
-         f'<a class="mm-photo" href="{rel(prefix, "harm-reduction-model/")}">{art.scene("menu-about", mood="dawn")}<span><small>Our approach</small><b>Every step counts</b></span></a>'),
+         f'<a class="mm-photo" href="{rel(prefix, "harm-reduction-model/")}">{art.photo("smile", prefix, eager=False)}<span><small>Our approach</small><b>Every step counts</b></span></a>'),
     ]
     sec_of = {"care": ("Programs", "Therapies"), "treat": ("Addictions",), "about": ("About",)}
     items = []
@@ -97,7 +97,7 @@ def menu(prefix, cur_section):
     return f"""<!--MENU-->
 <header id="top">
  <div class="wrap hbar">
-  <a class="logo" href="{home}" aria-label="The Healthier Choice Recovery, home"><img class="lf" src="{prefix}img/mark.svg" alt=""><span class="wm">The Healthier Choice<small>Recovery</small></span></a>
+  <a class="logo" href="{home}" aria-label="The Healthier Choice Recovery, home"><img class="logoimg" src="{prefix}img/logo.png" alt="THC, The Healthier Choice Recovery" width="900" height="307"></a>
   <nav class="mm" aria-label="Main"><ul class="mm-bar">{"".join(items)}</ul></nav>
   <div class="hcta">
    <a class="btn call-btn" href="{T}" aria-label="Call admissions, {A}"><svg><use href="#ph"/></svg><span>Call us</span></a>
@@ -125,7 +125,7 @@ def footer(prefix):
  <div class="wrap">
   <div class="fgrid">
    <div>
-    <div class="lg"><img class="lf" src="{prefix}img/mark-light.svg" alt=""><span class="wm">The Healthier Choice<small>Recovery</small></span></div>
+    <div class="lg"><img class="logoimg" src="{prefix}img/logo-dark.png" alt="THC, The Healthier Choice Recovery" width="900" height="307" loading="lazy"></div>
     <address>{e(C.ADDRESS)}<br>Admissions, 24/7 <a href="{T}">{A}</a></address>
     <p style="margin-top:14px">Licensed by the California Department of Health Care Services, license {C.DHCS_LICENSE} (expires {C.DHCS_EXPIRES}). NPI {C.NPI}.</p>{jc}
     <p style="margin-top:14px"><a href="{C.INSTAGRAM}" style="color:#fff">Instagram @thehealthierchoicerecovery</a></p>
@@ -138,7 +138,7 @@ def footer(prefix):
    <p>This website is not intended to give clinical or medical advice. In an emergency, call 911. For a mental health or substance use crisis, call or text <a href="tel:988">988</a>. SAMHSA's National Helpline is free and open 24/7: <a href="tel:+18006624357">1-800-662-4357</a>. Poison Control: <a href="tel:+18002221222">1-800-222-1222</a>.</p>
    <div class="bot"><span>© {YEAR} The Healthier Choice Recovery</span><span><a href="{C.LIVE}/privacy-policy/">Privacy policy</a></span></div>
   </div>
-  <div class="giant" aria-hidden="true">healthier</div>
+  <div class="giant" aria-hidden="true">healthier choice</div>
  </div>
 </footer>
 <!--/FOOT-->"""
@@ -214,7 +214,7 @@ def render_block(b, prefix):
     if t == "steps":
         return row(b, prefix, '<ol class="nsteps">' + "".join(f"<li><div><b>{e(a)}</b><p>{fill(c, prefix)}</p></div></li>" for a, c in b["items"]) + "</ol>")
     if t == "split":
-        pic = f'<img src="{prefix}img/{b["img"]}.jpg" alt="{e(b["alt"])}" loading="lazy">' if b.get("img") else art.scene(b["h"] + b.get("t", ""), b.get("mood"))
+        pic = f'<img src="{prefix}img/{b["img"]}.jpg" alt="{e(b["alt"])}" loading="lazy">' if b.get("img") else art.photo(b["h"] + b.get("t", ""), prefix)
         return (f'<div class="wrap split"><figure class="rv">{pic}</figure>'
                 f'<div class="rv">{head(b, prefix)}<div class="prose">{paras(b["p"], prefix)}</div>{tlink(b, prefix)}</div></div>')
     if t == "links":
@@ -243,7 +243,7 @@ def render_block(b, prefix):
             dl = "".join(f"<div><dt>{e(a)}</dt><dd>{v}</dd></div>" for a, v in c["lines"])
             progs = "".join(f'<li><a href="{rel(prefix, x)}">{e(BY[x]["title"])}</a></li>' for x in c["programs"])
             out.append(
-                f'<section class="split{" rev" if i % 2 else ""}" aria-labelledby="c{i}"><figure class="rv">{art.scene("campus" + c["name"], "dusk", title="Drawing: the hills around the San Fernando Valley at dusk")}</figure>'
+                f'<section class="split{" rev" if i % 2 else ""}" aria-labelledby="c{i}"><figure class="rv">{art.photo("circle", prefix)}</figure>'
                 f'<div class="rv"><p class="kickd">{e(c["sub"])}</p><h2 id="c{i}">{e(c["name"])}<span class="t">.</span></h2>'
                 f'<p class="addr"><svg width="20" height="20"><use href="#pin"/></svg>{e(c["addr"])}</p><p class="cnote">{e(c["note"])}</p>'
                 f'<dl class="cdl">{dl}</dl><p class="kickd" style="margin-top:26px">Programs here</p><ul class="plist">{progs}</ul>'
@@ -334,9 +334,9 @@ def hero(p, prefix):
     if p.get("img"):
         pic = f'<img src="{prefix}img/{p["img"]}.jpg" alt="{e(p["alt"])}" fetchpriority="high">'
     else:
-        pic = art.scene(p["path"], p.get("mood"))
+        pic = art.photo(p["path"], prefix, eager=True)
     cap = f'<figcaption>{e(p["caption"])}</figcaption>' if p.get("caption") else ""
-    right = f'<div class="pfw"><figure class="pframe">{pic}{cap}</figure>{art.hero_leaf()}</div>'
+    right = f'<div class="pfw"><figure class="pframe">{pic}{cap}</figure>{art.hero_mark(prefix)}</div>'
     hf = " has-facts" if p["facts"] else ""
     return (f'<section class="phero{hf}"><div class="ghost" aria-hidden="true">{e(p["ghost"])}</div><div class="wrap">{crumbs(p, prefix)}'
             f'<div class="pgrid"><div><p class="kick">{e(p["kick"])}</p><h1>{e(p["h1"])}{acc}</h1><p class="lead">{e(p["lead"])}</p>{ctas}</div>{right}</div></div></section>')
@@ -438,7 +438,7 @@ def render(p):
             if re.match(r"[A-HK-Z]", strip_tags(b["p"][0])):  # a narrow I or J makes a poor drop cap
                 inner = inner.replace('<div class="prose"><p>', '<div class="prose dc"><p>', 1)
         if bg == "mist" and prev_bg != "mist":
-            inner = art.watermark(p["path"] + str(j)) + inner
+            inner = art.watermark(p["path"] + str(j), prefix) + inner
         body.append(f'<section class="{" ".join(c for c in cls if c)}">{inner}</section>')
         prev_bg = bg
         first = False
@@ -448,7 +448,7 @@ def render(p):
                 body.append(il)
                 prev_bg = "il"
     if p["faqs"]:
-        wm = art.watermark(p["path"] + "faq") if prev_bg != "mist" else ""
+        wm = art.watermark(p["path"] + "faq", prefix) if prev_bg != "mist" else ""
         body.append(f'<section class="blk mist">{wm}{row(dict(h="Common", t="questions."), prefix, "<div class=faqs>" + faqs(p, prefix) + "</div>")}</section>')
         prev_bg = "mist"
     if p.get("sources"):
@@ -475,10 +475,10 @@ def render(p):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#12352B">
+<meta name="theme-color" content="#1B3857">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}css/menu.css">
 <link rel="stylesheet" href="{prefix}css/inner.css">
 <script>document.documentElement.classList.remove('no-js')</script>

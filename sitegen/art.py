@@ -158,3 +158,44 @@ def interlude(page, prefix):
             f'<p class="ilc">Outpatient care means you sleep at home or in sober living and come to us for treatment. Our Morrison Street office sits just off the 101 and the 405.</p></div>'
             f'<figure class="ilf rv">{scene(page["path"] + "il", mood="dusk")}<figcaption>The Valley at dusk</figcaption></figure>'
             f'{sprout_svg("gk gk-il")}</div></section>')
+
+
+# ───────────── THC brand art (December 2026 redesign) ─────────────
+# Photos from the client's current site, in site/img/. Swap in their own photography by adding files
+# here and to PHOTOS: (file stem, alt text, focal point for object-position).
+PHOTOS = {
+    "circle": ("A counselor talking with a small group of adults in a bright room", "55% 30%"),
+    "smile": ("A smiling woman taking part in a group session", "72% 35%"),
+    "support": ("A woman resting a hand on a man's shoulder in a support group", "60% 40%"),
+}
+ORDER = ["circle", "smile", "support"]
+
+
+def pick(seed):
+    return seed if seed in PHOTOS else ORDER[zlib.crc32(seed.encode()) % len(ORDER)]
+
+
+def photo(seed, prefix, eager=False, cls="ph"):
+    k = pick(seed)
+    alt, pos = PHOTOS[k]
+    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    return f'<img class="{cls}" src="{prefix}img/{k}.jpg" alt="{alt}" style="object-position:{pos}" {load}>'
+
+
+def hero_mark(prefix):
+    return f'<img class="hmark" src="{prefix}img/mark.png" alt="" aria-hidden="true">'
+
+
+def watermark(seed, prefix=""):
+    side = "l" if zlib.crc32(seed.encode()) % 2 else "r"
+    return f'<div class="gwm gwm-{side}" aria-hidden="true"><img src="{prefix}img/mark.png" alt=""></div>'
+
+
+def interlude(page, prefix):
+    if page.get("no_interlude"):
+        return ""
+    return (f'<section class="interlude" aria-label="Where we are"><div class="wrap ilg">'
+            f'<div class="iltx rv"><p class="kickd">You are not alone</p>'
+            f'<p class="ilq">Real people, real support, in Sherman Oaks.</p>'
+            f'<p class="ilc">Outpatient care means you sleep at home or in sober living, and come to us for treatment. Our Morrison Street office sits just off the 101 and the 405.</p></div>'
+            f'<figure class="ilf rv">{photo(page["path"] + "il", prefix)}</figure></div></section>')

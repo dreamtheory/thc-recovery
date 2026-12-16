@@ -10,10 +10,11 @@ and the Sanity exports `pages.json`, `pages.ndjson` (inner pages) and `home.json
 | File | What it is |
 | --- | --- |
 | `content.py` | Every inner page, plus the shared facts at the top (phones, address, license, insurers). Search it for `CONFIRM` |
-| `home.py` | Homepage content (`HOME`) and template |
+| `home.py` | Homepage content (`HOME`) and the code that fills `home.html` |
+| `home.html` | Homepage markup and script, with `%%PLACEHOLDERS%%` |
 | `build.py` | Templates: menu, hero, section types, insurance and contact forms, footer, structured data |
 | `tools.py` | Interactive blocks: self-checks (PHQ-9, GAD-7, AUDIT-C, CAGE-AID), signs checklists, level-of-care finder, checklists, tabs, safety plan |
-| `art.py` | The sprout-heart mark and the drawn Valley scenes |
+| `art.py` | Photo helpers (`PHOTOS`), the THC mark, and the older drawn scenes |
 | `expand/` | Optional extra content merged into pages (empty; see `expand/__init__.py`) |
 
 ## Before launch
