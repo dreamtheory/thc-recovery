@@ -114,3 +114,6 @@ footer .lg .logoimg{height:64px;width:auto;display:block}
 .util{background:linear-gradient(100deg,#0EADD5,#25ABA4)!important;color:#0F2238!important}
 .util a{color:#0F2238!important}
 @media (max-width:600px){header#top .logo .logoimg{height:40px}}
+.util{background:#13283F!important;color:#CAD9E8!important}.util a{color:#fff!important}
+.hcta .btn{box-shadow:none!important;border-radius:12px}
+.mm-btn.on::after,.mm-link.on::after{background:var(--cyan)}

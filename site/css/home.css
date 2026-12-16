@@ -449,3 +449,77 @@ html.motion .hspin{padding:104px 0 18px}
 html.motion .hs h2{font-size:clamp(32px,3.4vw,52px)}
 html.motion .hshead{margin-bottom:22px}
 @media (max-height:860px){html.motion .pcimg{height:150px}html.motion .pc p{font-size:14.5px}html.motion .pc li:nth-child(3){display:none}}
+
+/* ════════ Type refinement: lighter, calmer, no gradient-filled text ════════ */
+h1,h2,h3{font-weight:600;letter-spacing:-.02em}
+h2{font-weight:600}
+h3{font-weight:600}
+h2 .t,h1 .t,.dark h2 .t,.grow h2 .t,.phero h1 .t,.interlude .t,.insx h2 span,.hx h1 .acc>span,.lcard .big,.call .num span,.callx .num span{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:var(--moss)!important}
+.dark h2 .t,.grow h2 .t,.phero h1 .t,.hx h1 .acc>span,.callx .num span,.hs h2 .t{color:#5FD3F0!important}
+.hx h1{font-weight:600!important;letter-spacing:-.03em!important;line-height:1!important;font-size:clamp(44px,6.2vw,96px)!important}
+.phero h1{font-weight:600!important;letter-spacing:-.03em!important;line-height:1!important;font-size:clamp(40px,5.4vw,80px)!important}
+.litt{font-weight:500!important;letter-spacing:-.015em!important;line-height:1.25!important;font-size:clamp(26px,3vw,44px)!important}
+.tkr span{font-weight:600!important;letter-spacing:-.01em!important;font-size:clamp(20px,2.2vw,30px)!important}
+.pckey{font-weight:600!important;letter-spacing:-.03em!important;font-size:clamp(52px,5.4vw,80px)!important}
+.stats b{font-weight:600!important;letter-spacing:-.03em!important}
+.gnum b,.callx .num,.call .num,.anum{font-weight:600!important;letter-spacing:-.03em!important}
+.grow h2,.hs h2,.insx h2,.phead h2,.state h2,.route h2,.fhead h2{letter-spacing:-.025em}
+.pcall span,.hxch>p,.hxch b,.togph figcaption,.card.how li b,.tcards b{font-weight:600!important}
+.prog .big,.lcard .big,.hyear,.ilq,.giant,.ghost{font-weight:600!important;letter-spacing:-.04em!important}
+.btn,.tlink{font-weight:600}
+.hxk span{font-weight:600}
+
+/* ════════ Refined pass: quieter, flatter, more whitespace ════════ */
+.ghost,.giant,.gwm,.hmark,.litmark,.chips3,.pckey{display:none!important}
+.btn,.btn:hover,.btn:active{box-shadow:none!important;transform:none!important}
+.btn{border-radius:12px;min-height:50px;font-weight:600;transition:background .2s,color .2s,opacity .2s}
+.btn:hover{opacity:.9}
+.btn.sage{background:var(--cyan)!important;color:#0F2238}
+.btn.light{box-shadow:inset 0 0 0 1px var(--line)!important}
+.btn.glass{box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)!important;background:transparent}
+.util{background:#13283F!important;color:#CAD9E8!important;font-size:13px}.util a{color:#fff!important}
+/* headings: smaller, calmer */
+h2,.phead h2,.grow h2,.hs h2,.insx h2,.fhead h2,.route h2{font-size:clamp(32px,3.6vw,52px)!important;line-height:1.08!important}
+.hx h1{font-size:clamp(42px,5.4vw,80px)!important;max-width:13ch}
+.phero h1{font-size:clamp(38px,4.6vw,68px)!important}
+.lead,.hxl{font-size:18px!important;line-height:1.6}
+/* surfaces: flat cards with hairlines, gentle radii */
+.card,.faq,.finder,.lcard,.form,.info>div,.cards article,.opt label,.copts a,.hxch a,.insm li,.tiles li,.facts dl,.still,.lside,.qcard,.rcard{box-shadow:none!important}
+.faq,.lcard,.cards article,.card:not(.how){border:1px solid var(--line)}
+.opt label{box-shadow:none!important}.opt input:checked+label{box-shadow:inset 0 0 0 1.5px var(--moss)!important}
+.finder,.hxch{box-shadow:0 20px 50px -30px rgba(15,34,56,.45)!important}
+.facts dl{box-shadow:0 20px 50px -30px rgba(15,34,56,.35)!important;border:1px solid var(--line)}
+.pframe,.togph,.split figure,.ilf,.lframe,.p1,.p2,.pp{border-radius:24px!important}
+.pframe{box-shadow:0 30px 60px -30px rgba(0,0,0,.5)!important;aspect-ratio:4/4.6}
+.pframe::after{display:none}
+.pc{border-radius:22px}
+.pcimg{height:clamp(160px,22vh,220px)}
+/* ticker: a quiet line, not a banner */
+.tick{background:#fff!important;color:var(--ink)!important;border-bottom:1px solid var(--line);padding:16px 0}
+.tkr span{font:500 16px var(--body)!important;letter-spacing:0!important;padding:0 18px;color:var(--mute)}
+.tkr i{width:5px;height:5px;border-radius:50%;background:var(--cyan);transform:none;opacity:1}
+/* stats: white with a thin accent rule */
+.stats{background:#fff!important;color:var(--ink)!important;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats li{border-left:2px solid var(--cyan)}
+.stats b{font-size:clamp(44px,4.6vw,68px)!important;color:var(--navy)}
+.stats span{color:var(--mute);font-weight:500}
+/* hero: softer overlay */
+.hxbg::after{background:linear-gradient(90deg,rgba(19,40,63,.88) 0%,rgba(19,40,63,.6) 42%,rgba(19,40,63,.1) 78%),linear-gradient(0deg,rgba(19,40,63,.75) 0%,rgba(19,40,63,0) 40%)!important}
+.hxk span{background:rgba(255,255,255,.14)!important;color:#fff!important;letter-spacing:.04em}
+.hxch{border-radius:20px}
+.hxch a{background:transparent;border:1px solid var(--line)}
+/* statement: smaller and lighter */
+.litt{font-size:clamp(24px,2.6vw,38px)!important;line-height:1.35!important}
+.lit{padding:clamp(80px,10vw,140px) 0}
+/* insurance tiles, areas, chips: hairline style */
+.insm li{border:1px solid var(--line);height:84px;font-weight:600!important;font-size:17px!important}
+.areas a,.chips button{border:1px solid var(--line)}
+.grow,.hs{background:var(--navy)!important}
+.gring .bar{stroke:var(--cyan)}
+.card .ic{background:var(--mist);color:var(--moss)}
+.card.how{border:0}
+.callx .num{font-size:clamp(52px,9vw,140px)!important}
+.interlude{background:var(--mist)!important}
+.lcard .big{color:var(--moss)!important}
+.phero{background:var(--navy)!important}
+.prog-bar div i,.hsbar i,.qctl .bar i{background:var(--cyan)!important}

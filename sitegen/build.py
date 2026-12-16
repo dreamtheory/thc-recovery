@@ -478,7 +478,7 @@ def render(p):
 <meta name="theme-color" content="#1B3857">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}css/menu.css">
 <link rel="stylesheet" href="{prefix}css/inner.css">
 <script>document.documentElement.classList.remove('no-js')</script>
