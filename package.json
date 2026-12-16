@@ -1,0 +1,34 @@
+{
+  "name": "thc-recovery",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sanity Studio for the The Healthier Choice Recovery website",
+  "type": "module",
+  "scripts": {
+    "dev": "sanity dev",
+    "start": "sanity start",
+    "build": "sanity build",
+    "deploy": "sanity deploy",
+    "deploy-graphql": "sanity graphql deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "sanity"
+  ],
+  "engines": {
+    "node": ">=22.21"
+  },
+  "dependencies": {
+    "@sanity/icons": "^5.4.1",
+    "@sanity/vision": "^7.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.0.0",
+    "styled-components": "^6.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}

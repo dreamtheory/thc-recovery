@@ -1,0 +1,5 @@
+# The Healthier Choice Recovery static site. Works with the Cloudways webroot set to public_html/site.
+DirectoryIndex index.html
+Options -Indexes
+# Ignore any rewrite rules inherited from a parent folder's .htaccess.
+RewriteEngine Off

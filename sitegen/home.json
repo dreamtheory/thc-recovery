@@ -1,0 +1,358 @@
+{
+ "_id": "homePage",
+ "_type": "homePage",
+ "hero": {
+  "kicker": "Sherman Oaks · outpatient addiction and mental health care",
+  "headingLine1": "The healthier choice,",
+  "headingLine2": "toward lasting",
+  "headingAccent": "recovery.",
+  "lead": "Compassionate, personalized care with a harm reduction approach. No judgment, no pressure. You don't have to figure it out alone.",
+  "chooserQuestion": "Where would you like to start?",
+  "chooser": [
+   {
+    "_key": "hc0",
+    "_type": "chooserOption",
+    "label": "For myself",
+    "title": "I need help",
+    "detail": "Talk to admissions, 24/7",
+    "href": "admissions/"
+   },
+   {
+    "_key": "hc1",
+    "_type": "chooserOption",
+    "label": "For someone I love",
+    "title": "Family support",
+    "detail": "How to help, without enabling",
+    "href": "family-support/"
+   },
+   {
+    "_key": "hc2",
+    "_type": "chooserOption",
+    "label": "Insurance",
+    "title": "Check coverage",
+    "detail": "Free and confidential",
+    "href": "insurance-coverage/#verify"
+   },
+   {
+    "_key": "hc3",
+    "_type": "chooserOption",
+    "label": "Not sure yet",
+    "title": "Find a program",
+    "detail": "Three quick questions",
+    "href": "#start"
+   }
+  ]
+ },
+ "about": {
+  "heading": "Care that meets you",
+  "headingAccent": "where you are.",
+  "lead": "We treat substance use and mental health with personalized, evidence-based care. Not a one-size-fits-all program, and never a lecture.",
+  "featureTitle": "Progress, not punishment.",
+  "featureText": "With harm reduction, you don't have to promise total abstinence on day one. Using less, starting therapy, beginning MAT, stopping: every step counts.",
+  "cards": [
+   {
+    "_key": "ha0",
+    "_type": "titledText",
+    "title": "No judgment, no pressure.",
+    "text": "Be honest about what you use. That honesty is what makes a plan safe and useful."
+   },
+   {
+    "_key": "ha1",
+    "_type": "titledText",
+    "title": "Mind and body, together.",
+    "text": "Anxiety, depression and trauma are treated alongside substance use, by one team."
+   }
+  ],
+  "howTitle": "How care works here.",
+  "how": [
+   {
+    "_key": "hw0",
+    "_type": "titledText",
+    "title": "Talk",
+    "text": "A free, confidential call with admissions, day or night."
+   },
+   {
+    "_key": "hw1",
+    "_type": "titledText",
+    "title": "Plan",
+    "text": "An assessment and a plan built around your life and goals."
+   },
+   {
+    "_key": "hw2",
+    "_type": "titledText",
+    "title": "Treat",
+    "text": "Therapy, groups and medical care at the level that fits."
+   },
+   {
+    "_key": "hw3",
+    "_type": "titledText",
+    "title": "Continue",
+    "text": "Step down as you grow, with aftercare and relapse planning."
+   }
+  ]
+ },
+ "programs": {
+  "heading": "Day and outpatient programs,",
+  "headingAccent": "around your life.",
+  "lead": "Three levels of care, plus medication-assisted treatment. You can move between them as you progress.",
+  "items": [
+   {
+    "_key": "hp0",
+    "_type": "homeProgram",
+    "keyFact": "PHP",
+    "name": "Partial hospitalization",
+    "subtitle": "Our most structured level",
+    "heading": "A full day of care, home each night.",
+    "description": "Treatment four to eight hours a day, up to five days a week, while you live at home or in sober living.",
+    "points": [
+     "Group and individual therapy",
+     "Medical and psychiatric care",
+     "Holistic groups: yoga, art, mindfulness"
+    ],
+    "pagePath": "partial-hospitalization-program/"
+   },
+   {
+    "_key": "hp1",
+    "_type": "homeProgram",
+    "keyFact": "IOP",
+    "name": "Intensive outpatient",
+    "subtitle": "Built around work, school and family",
+    "heading": "Real treatment, around your schedule.",
+    "description": "Several sessions a week. Many people start here, and many step down to it from PHP.",
+    "points": [
+     "Group therapy at the heart of it",
+     "Relapse prevention planning",
+     "One-to-one sessions with your therapist"
+    ],
+    "pagePath": "intensive-outpatient-program/"
+   },
+   {
+    "_key": "hp2",
+    "_type": "homeProgram",
+    "keyFact": "OP",
+    "name": "Outpatient",
+    "subtitle": "A lighter schedule",
+    "heading": "Steady support, at your pace.",
+    "description": "Regular therapy on a lighter schedule. A good first step, and the natural next step after IOP.",
+    "points": [
+     "Individual and group therapy",
+     "Medication management",
+     "Aftercare and community support"
+    ],
+    "pagePath": "outpatient-program/"
+   },
+   {
+    "_key": "hp3",
+    "_type": "homeProgram",
+    "keyFact": "MAT",
+    "name": "Medication-assisted",
+    "subtitle": "For opioid and alcohol use disorders",
+    "heading": "Medication, plus support.",
+    "description": "FDA-approved medications with counseling, to ease cravings and withdrawal and lower the risk of overdose.",
+    "points": [
+     "Options explained by our medical team",
+     "Naloxone education",
+     "Coordinated with your therapy"
+    ],
+    "pagePath": "medication-assisted-treatment/"
+   }
+  ]
+ },
+ "admissions": {
+  "heading": "Getting started,",
+  "headingAccent": "step by step.",
+  "lead": "From the first call to your first day, our admissions team explains every step. You can call for yourself or for someone else.",
+  "steps": [
+   {
+    "_key": "hs0",
+    "_type": "titledText",
+    "title": "Call or send a message",
+    "text": "Call 818-538-3060 any time, day or night. A real person will listen and explain your options."
+   },
+   {
+    "_key": "hs1",
+    "_type": "titledText",
+    "title": "Free insurance check",
+    "text": "Share your plan details by phone or online. We explain your coverage and any costs before you commit."
+   },
+   {
+    "_key": "hs2",
+    "_type": "titledText",
+    "title": "A short assessment",
+    "text": "A conversation about substance use, mental health, medical history and your goals."
+   },
+   {
+    "_key": "hs3",
+    "_type": "titledText",
+    "title": "Your treatment plan",
+    "text": "Together we choose PHP, IOP or outpatient care, and build a plan around your schedule."
+   },
+   {
+    "_key": "hs4",
+    "_type": "titledText",
+    "title": "Your first day",
+    "text": "A start date, directions and what to bring. Then you meet your care team and begin."
+   }
+  ]
+ },
+ "everyStep": {
+  "heading": "Every step",
+  "headingAccent": "counts.",
+  "steps": [
+   {
+    "_key": "hg0",
+    "_type": "titledText",
+    "title": "Using less",
+    "text": "Fewer days, smaller amounts, avoiding the riskiest combinations. Progress you can measure."
+   },
+   {
+    "_key": "hg1",
+    "_type": "titledText",
+    "title": "Using more safely",
+    "text": "Never using alone, carrying naloxone, not mixing depressants. Staying alive is step one."
+   },
+   {
+    "_key": "hg2",
+    "_type": "titledText",
+    "title": "Starting treatment",
+    "text": "Therapy, a structured program, or medication-assisted treatment. Support that fits your life."
+   },
+   {
+    "_key": "hg3",
+    "_type": "titledText",
+    "title": "Stopping",
+    "text": "Abstinence, when and if you are ready, with support to keep it. The goal we work toward together."
+   }
+  ]
+ },
+ "insurance": {
+  "heading": "Most major insurance,",
+  "headingAccent": "checked for free.",
+  "lead": "Insurance may cover up to 100% of treatment, depending on your plan. We check your benefits and explain any costs before you commit.",
+  "note": "We are not able to accept Medi-Cal (Medicaid) or Medicare. Ask about cash pay and financing."
+ },
+ "location": {
+  "heading": "Sherman Oaks.",
+  "headingAccent": "Close to all of LA.",
+  "lead": "Our office sits where the 101 meets the 405. People come to us from across the Valley, the Westside and greater Los Angeles."
+ },
+ "questions": {
+  "heading": "Questions,",
+  "headingAccent": "answered honestly.",
+  "items": [
+   {
+    "_key": "hq0",
+    "_type": "homeFaq",
+    "category": "Cost",
+    "question": "How much does treatment cost?",
+    "shortAnswer": "It depends on your plan.",
+    "answer": "Insurance may cover up to 100% of treatment, depending on your plan and level of care. We check your benefits for free, and offer cash-pay and financing options.",
+    "linkLabel": "Check coverage",
+    "linkHref": "insurance-coverage/#verify"
+   },
+   {
+    "_key": "hq1",
+    "_type": "homeFaq",
+    "category": "Cost",
+    "question": "Do you accept Medi-Cal or Medicare?",
+    "shortAnswer": "No.",
+    "answer": "We work with most major private insurance plans, and offer cash-pay and financing options.",
+    "linkLabel": "Plans we work with",
+    "linkHref": "insurance-coverage/"
+   },
+   {
+    "_key": "hq2",
+    "_type": "homeFaq",
+    "category": "Programs",
+    "question": "What levels of care do you offer?",
+    "shortAnswer": "PHP, IOP and outpatient.",
+    "answer": "Partial hospitalization is our most structured level. Intensive outpatient fits around work and school. Outpatient is a lighter schedule, often a step down.",
+    "linkLabel": "Compare programs",
+    "linkHref": "#programs"
+   },
+   {
+    "_key": "hq3",
+    "_type": "homeFaq",
+    "category": "Programs",
+    "question": "Do you treat mental health too?",
+    "shortAnswer": "Yes, at the same time.",
+    "answer": "We treat depression, anxiety, PTSD and other conditions alongside substance use, with one team and one plan.",
+    "linkLabel": "Dual diagnosis",
+    "linkHref": "dual-diagnosis-treatment/"
+   },
+   {
+    "_key": "hq4",
+    "_type": "homeFaq",
+    "category": "Approach",
+    "question": "Do I have to commit to abstinence?",
+    "shortAnswer": "No.",
+    "answer": "We use a harm reduction approach. You can start with your own goals, and they can change as you go.",
+    "linkLabel": "Our approach",
+    "linkHref": "harm-reduction-model/"
+   },
+   {
+    "_key": "hq5",
+    "_type": "homeFaq",
+    "category": "Approach",
+    "question": "Will I have access to medical care?",
+    "shortAnswer": "Yes.",
+    "answer": "Our team includes a medical doctor, a psychiatrist and licensed therapists.",
+    "linkLabel": "Withdrawal and MAT",
+    "linkHref": "medication-assisted-treatment/"
+   },
+   {
+    "_key": "hq6",
+    "_type": "homeFaq",
+    "category": "Practical",
+    "question": "Can I keep working or going to school?",
+    "shortAnswer": "Yes, in IOP and outpatient.",
+    "answer": "PHP takes most of the day. IOP and outpatient care are planned around work, school and family.",
+    "linkLabel": "About IOP",
+    "linkHref": "intensive-outpatient-program/"
+   },
+   {
+    "_key": "hq7",
+    "_type": "homeFaq",
+    "category": "Practical",
+    "question": "Can I bring my phone or laptop?",
+    "shortAnswer": "Yes.",
+    "answer": "Phones and laptops are welcome. Please silence them during groups, therapy and other clinical time.",
+    "linkLabel": "What to bring",
+    "linkHref": "admissions/"
+   },
+   {
+    "_key": "hq8",
+    "_type": "homeFaq",
+    "category": "Privacy",
+    "question": "Is my call confidential?",
+    "shortAnswer": "Yes.",
+    "answer": "Your call, your insurance check and your treatment are confidential under HIPAA and federal rules for substance use records.",
+    "linkLabel": "Call now",
+    "linkHref": "tel:+18185383060"
+   },
+   {
+    "_key": "hq9",
+    "_type": "homeFaq",
+    "category": "Practical",
+    "question": "Can I call for a family member?",
+    "shortAnswer": "Yes.",
+    "answer": "We can explain the options and help you think about how to talk with them.",
+    "linkLabel": "Family support",
+    "linkHref": "family-support/"
+   }
+  ]
+ },
+ "start": {
+  "heading": "Not sure where to start?",
+  "headingAccent": "Start here.",
+  "lead": "Three quick questions point you to a level of care and the right next step. No personal details needed."
+ },
+ "closing": {
+  "label": "Admissions · open 24/7 · free and confidential",
+  "line": "For you, or for someone you love. You don't have to figure it out alone."
+ },
+ "seo": {
+  "title": "The Healthier Choice Recovery | Outpatient Rehab in Sherman Oaks, Los Angeles",
+  "description": "Outpatient addiction and mental health treatment in Sherman Oaks: PHP, IOP and outpatient programs with a harm reduction approach."
+ }
+}
