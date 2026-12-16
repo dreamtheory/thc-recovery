@@ -133,8 +133,7 @@ def render():
     A, T = C.ADM
     h = H["hero"]
     words = (h["line1"] + " " + h["line2"]).split()
-    hw = "".join(f'<span class="w" style="--d:{i * 70}ms"><span>{e(w)}</span></span> ' for i, w in enumerate(words))
-    hw += f'<span class="w acc" style="--d:{len(words) * 70}ms"><span>{e(h["accent"])}</span></span>'
+    hw = e(" ".join(words)) + f' <span class="acc">{e(h["accent"])}</span>'
     pr, ab, gr, ad, ins, loc, q, st = (H[k] for k in ("programs", "about", "grow", "admissions", "insurance", "location", "questions", "start"))
     pcards = "".join(f'''<article class="pc">
  <div class="pcimg">{art.photo(PROG_PHOTO[p["big"]], "")}<span class="pckey">{e(p["big"])}</span></div>
@@ -149,7 +148,7 @@ def render():
     js = lambda v: json.dumps(v, ensure_ascii=False).replace("</", "<\\/")  # noqa: E731
     R = {
         "SITE_URL": C.SITE_URL, "LD": ld.replace("</", "<\\/"), "T": T, "A": e(A), "A1": a1, "A2": a2, "A3": a3,
-        "HERO_PHOTO": art.photo("circle", "", eager=True), "HERO_WORDS": hw, "HERO_LEAD": e(h["lead"]),
+        "HERO_PHOTO": art.photo("smile", "", eager=True), "HERO_WORDS": hw, "HERO_LEAD": e(h["lead"]),
         "CHOOSER_Q": e(h["chooserQuestion"]),
         "CHOOSER": "".join(f'<a href="{u}"><small>{e(a)}</small><b>{e(b)}</b><span>{e(c)}</span><svg><use href="#arr"/></svg></a>' for a, b, c, u in h["chooser"]),
         "TICK": "".join(f'<span>{e(x)}</span><i></i>' for x in TICKER),
